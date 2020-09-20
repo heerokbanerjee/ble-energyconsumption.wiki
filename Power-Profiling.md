@@ -1,5 +1,5 @@
 ## Device Configuration
 
-`CONFIG_LOG=y`
+``````CONFIG_LOG=y``````
 
-`CONFIG_LOG_PRINTK=y`
+``````CONFIG_LOG_PRINTK=y``````
